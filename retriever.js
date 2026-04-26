@@ -22,6 +22,6 @@ const vectorStore = new SupabaseVectorStore(embeddings, {
     tableName: "documents",
     queryName: "match_documents"
 })
-const retriever = vectorStore.asRetriever()
+const retriever = vectorStore.asRetriever(6)
 
 export {retriever}

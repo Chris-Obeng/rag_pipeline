@@ -46,7 +46,7 @@ try {
         translationChain
     ])
 
-    const res = await chain.invoke({sentence: "i dont liked mondays", language: "Russian"})
+    const res = await chain.invoke({sentence: "i dont like mondays", language: "Russian"})
     console.log(res)
     // yes it works!!!
 } catch (e) {
